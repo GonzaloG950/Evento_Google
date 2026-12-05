@@ -1,0 +1,1 @@
+Pon aqui las fotos de la bienvenida (.jpg, .png o .webp). Se mostraran solas, ordenadas por nombre.

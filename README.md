@@ -20,7 +20,8 @@ ordenados por nombre (foto1.jpg, foto2.jpg, ...):
   src/assets/imagenes/juez/         -> conferencia El juez también se equivoca
   src/assets/videos/taller/         -> video de Nikol Vannesa (.mp4 o .webm)
 
-Formatos: .jpg .jpeg .png .webp (fotos) y .mp4 .webm .mov (video).
+Formatos: .jpg .jpeg .png .webp (fotos) y .mp4 .webm .mov (videos). Fotos y videos pueden ir mezclados
+en la misma carpeta: los videos aparecen al final del carrusel de la sección.
 Si el servidor está corriendo, la página se actualiza sola.
 
 ## Publicar
